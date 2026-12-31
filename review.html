@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+if (location.protocol.startsWith('http')) {
+  const current = new URL(location.href);
+  if (current.searchParams.get('v') !== '9.6') {
+    current.searchParams.set('v', '9.6');
+    history.replaceState(history.state, '', current);
+  }
+}
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  window.filmWorker = navigator.serviceWorker.register('sw.js?v=9.6', {updateViaCache:'none'}).catch(() => null);
+}
+</script>
+<script defer fetchpriority="high" src="loading.js?v=9.6"></script>
+<title>破势 · 分镜手记</title><link rel="preload" as="image" href="film/ix-4.jpg" fetchpriority="high">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=9.6">
+<style>
+main{margin:0 auto;width:min(960px,90%);padding-bottom:64px;color:#deded2}
+.top,.links{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.top{padding:25px 0}.top a,.links a,li time,.photos span{color:var(--gold);font:14px/1.6 var(--serif);letter-spacing:.05em}
+main a:hover{color:white}main a:hover img{opacity:.85}
+main h1,main h2{font:500 clamp(24px,4vw,36px)/1.5 var(--serif);letter-spacing:.09em;color:var(--ivory);margin:35px 0 15px;position:static;display:block;text-shadow:none}
+main h1{font-size:clamp(30px,6vw,52px);margin-top:0}
+main p{font:16px/2 var(--serif)}main li p+p{margin-top:.3em;color:#a1d6c9}
+main figure{margin:20px 0}figcaption,.sub{color:#b4c3bc;font-size:13px;margin:10px 0}
+main ol{padding:0;list-style:none}main li{display:grid;grid-template-columns:160px 1fr;align-items:baseline;gap:18px;padding:15px 0;border-top:1px solid #ffffff26}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.photos img{height:auto;margin-bottom:5px}
+.links{margin-top:42px;padding-top:22px;border-top:1px solid #ffffff26}
+@media(max-width:650px){main li{display:block}main time{display:block;margin-bottom:5px}.photos{gap:12px}.photos span{font-size:12px}}
+
+#seconds{scroll-margin-top:22px}
+.beats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:0 32px;margin:16px 0 45px}
+.beats a{display:flex;gap:18px;padding:13px 4px;align-items:baseline;border-top:1px solid #aaa4;font:15px/1.7 var(--serif);color:var(--ivory)}
+.beats time{font:600 14px/1.7 ui-monospace,monospace;color:var(--gold)}
+.beats a:hover,.beats a:focus-visible{color:#a1d6c9;background:#abdcdc0a}
+</style></head><body><main>
+<div class="top"><a href="index.html#film">← 校场比武</a><a href="#seconds">逐秒拆招 ↓</a><a href="compare.html">双屏逐帧对照 →</a></div>
+<h1>破势 · 分镜手记</h1><p>「师妹，人可以走，宗门的剑得留下。」</p><p>「师姐，接得住吗？」</p><div class="sub">雨隙 Ⅸ　/　9.6　/　30 秒　/　MAGI 2.5　/　1920 × 1080　/　25 帧每秒</div>
+<figure><a href="film/poshi-96.mp4"><img fetchpriority="high" width="1920" height="1080" style="height:auto" src="film/ix-4.jpg" alt="柳青的青龙与刘晴的黑虎在白石校场相遇"></a><figcaption>龙虎相逢　·　点图播放全片</figcaption></figure><h2>雨中五段</h2><ol><li><time><a href="film/poshi-96.mp4#t=0.00,7.12">0.00–7.12 秒 ↗</a></time><div><p>山门留剑</p><p>柳青要带宗门的剑下山。师姐刘晴横枪拦路。</p></div></li>
+<li><time><a href="film/poshi-96.mp4#t=7.12,14.48">7.12–14.48 秒 ↗</a></time><div><p>蹬柱反劈</p><p>刘晴连刺三枪，逼得柳青退到朱柱旁。柳青提膝闪过低扫，借柱扑回，剑锋自上而下砸中枪杆。落地还没站稳，刘晴的枪已经追到。</p></div></li>
+<li><time><a href="film/poshi-96.mp4#t=14.48,22.64">14.48–22.64 秒 ↗</a></time><div><p>贴身抢攻</p><p>柳青从枪下抢进，左臂撞肩。刘晴顶膝被截，吃了一记低踢，回身把柳青蹬倒。柳青撑地翻滚，长枪扎在身旁。她贴着枪锋起身连攻，刘晴在红墙前横移反刺。</p></div></li>
+<li><time><a href="film/poshi-96.mp4#t=22.64,27.00">22.64–27.00 秒 ↗</a></time><div><p>剑扇引龙</p><p>柳青旋身避开下砸，右手剑抢攻，左手开扇。青龙与黑虎在两人身后相撞。她低头让过横枪，扇子收回腰间，剑又向前送出。</p></div></li>
+<li><time><a href="film/poshi-96.mp4#t=27.00,30.00">27.00–30.00 秒 ↗</a></time><div><p>踏水分庭</p><p>刘晴挥枪重砸，柳青屈膝闪过，反挑震开枪头。刘晴脚跟落地又反刺，两人最后一次撞在一起。师妹仍然握剑，师姐仍然守门。</p></div></li>
+</ol><section id="seconds"><h2>逐秒拆招</h2><p>选一秒，跟着剑尖和脚步看这一合。</p><div class="beats"><a href="film/poshi-96.mp4#t=7,8"><time>07s</time><span>刘晴连刺，柳青举剑格开、退步</span></a><a href="film/poshi-96.mp4#t=8,9"><time>08s</time><span>变枪扫脚，柳青提膝、蹬柱反扑</span></a><a href="film/poshi-96.mp4#t=9,10"><time>09s</time><span>腾身下劈，刘晴斜架后追刺</span></a><a href="film/poshi-96.mp4#t=10,11"><time>10s</time><span>柳青落地格枪，进步直刺，刘晴竖杆挡</span></a><a href="film/poshi-96.mp4#t=11,12"><time>11s</time><span>伏身让剑，低扫逼脚，柳青提膝</span></a><a href="film/poshi-96.mp4#t=12,13"><time>12s</time><span>柳青上步直刺，刘晴立枪封剑</span></a><a href="film/poshi-96.mp4#t=13,14"><time>13s</time><span>柳青撤剑再削，刘晴变线招架</span></a><a href="film/poshi-96.mp4#t=14,15"><time>14s</time><span>刘晴横抽，柳青俯冲，从枪下挑开</span></a><a href="film/poshi-96.mp4#t=15,16"><time>15s</time><span>柳青抵肩进身，刘晴抬膝，柳青压手</span></a><a href="film/poshi-96.mp4#t=16,17"><time>16s</time><span>柳青低踢，刘晴旋身反蹬，柳青折腰撑地</span></a><a href="film/poshi-96.mp4#t=17,18"><time>17s</time><span>柳青撑地扫腿，刘晴跃起下扎，柳青滚避</span></a><a href="film/poshi-96.mp4#t=18,19"><time>18s</time><span>柳青起身格枪，反挑，刘晴斜架</span></a><a href="film/poshi-96.mp4#t=19,20"><time>19s</time><span>柳青收剑再刺，刘晴拦截后回扫</span></a><a href="film/poshi-96.mp4#t=20,21"><time>20s</time><span>柳青俯身闪枪、进步平刺，刘晴后撤反刺</span></a><a href="film/poshi-96.mp4#t=21,22"><time>21s</time><span>柳青上撩，刘晴抡枪压下、扫脚</span></a><a href="film/poshi-96.mp4#t=22,23"><time>22s</time><span>柳青提膝躲枪，落脚格开追刺</span></a><a href="film/poshi-96.mp4#t=23,24"><time>23s</time><span>刘晴下砸，柳青旋身闪开、取扇</span></a><a href="film/poshi-96.mp4#t=24,25"><time>24s</time><span>刘晴追枪，柳青展扇低身避过</span></a><a href="film/poshi-96.mp4#t=25,26"><time>25s</time><span>柳青送剑，刘晴下拨，转腰回扫</span></a><a href="film/poshi-96.mp4#t=26,27"><time>26s</time><span>刘晴横扫，柳青低头合扇，起身回刺</span></a><a href="film/poshi-96.mp4#t=27,28"><time>27s</time><span>刘晴抢刺，翻杆下砸，柳青屈膝格挡</span></a><a href="film/poshi-96.mp4#t=28,29"><time>28s</time><span>柳青起身反挑，刘晴退步踩稳</span></a><a href="film/poshi-96.mp4#t=29,30"><time>29s</time><span>柳青挡刺、转腕回斩，刘晴横枪截住</span></a></div></section><h2>动作参考</h2><div class="photos"><a href="stills/ix-3.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-3.jpg" alt="回首"><span>回首</span></a>
+<a href="stills/ix-4.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-4.jpg" alt="踏水"><span>踏水</span></a>
+<a href="stills/ix-7.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-7.jpg" alt="反挑"><span>反挑</span></a>
+<a href="stills/ix-8.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-8.jpg" alt="借柱"><span>借柱</span></a>
+<a href="stills/ix-9.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-9.jpg" alt="低身"><span>低身</span></a>
+<a href="stills/ix-11.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-11.jpg" alt="腾空"><span>腾空</span></a>
+<a href="stills/ix-12.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-12.jpg" alt="落剑"><span>落剑</span></a>
+<a href="stills/ix-13.jpg"><img loading="lazy" decoding="async" width="1920" height="1080" src="stills/ix-13.jpg" alt="回斩"><span>回斩</span></a>
+</div><div class="links"><a href="index.html?v=9.6#ending">最后一合</a><a href="compare.html">双屏对照</a><a href="index.html#film">返回短片</a></div></main></body></html>

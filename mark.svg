@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" fill="#e8c893">
+<g transform="translate(28 44)">
+<path id="a" d="M0-3-3-39Q0-42 3-39Z"/><use href="#a" transform="rotate(14) scale(.94)"/><use href="#a" transform="rotate(-14) scale(.94)"/>
+<use href="#a" transform="rotate(28) scale(.87)"/><use href="#a" transform="rotate(-28) scale(.87)"/>
+<use href="#a" transform="rotate(42) scale(.8)"/><use href="#a" transform="rotate(-42) scale(.8)"/><use href="#a" transform="rotate(56) scale(.74)"/><use href="#a" transform="rotate(-56) scale(.74)"/>
+<path d="M-3 0 0-3 3 0 0 5Z" fill="#d26845"/>
+</g></svg>
